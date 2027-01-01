@@ -7,6 +7,7 @@ import Image from "next/image";
 const NAV = [
   { href: "/#services", label: "Services" },
   { href: "/#approach", label: "How we work" },
+  { href: "https://tools.justbecause.ph", label: "Tools" },
   { href: "/#contact", label: "Contact" },
 ];
 

@@ -8,6 +8,7 @@ if (typeof window !== "undefined" && posthogKey) {
           api_host: process.env.NEXT_PUBLIC_POSTHOG_HOST,
           capture_pageview: "history_change",
           capture_pageleave: true,
+          cross_subdomain_cookie: false,
         });
       })
       .catch(() => {

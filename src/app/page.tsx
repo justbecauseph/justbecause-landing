@@ -2,6 +2,7 @@ import Image from "next/image";
 import Header from "./components/Header";
 import Footer from "./components/Footer";
 import Reasons from "./components/Reasons";
+import ToolsLedger from "./components/ToolsLedger";
 import ContactForm from "./components/ContactForm";
 import ObfuscatedContact from "./components/ObfuscatedContact";
 
@@ -79,17 +80,34 @@ export default function Home() {
         <section aria-label="Cloud partners" className="border-y border-line bg-mist/60">
           <div className="mx-auto flex max-w-6xl flex-wrap items-center gap-x-10 gap-y-4 px-6 py-6">
             <p className="text-[15px] text-ink/60">Cloud partners</p>
-            <Image
-              src="/digitalocean.svg"
-              alt="DigitalOcean partner"
-              width={200}
-              height={65}
-              className="h-9 w-auto rounded mix-blend-multiply"
-            />
+            <a
+              href="https://m.do.co/c/9f747fafac47"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="DigitalOcean partner"
+              className="transition-opacity hover:opacity-80"
+            >
+              <Image
+                src="/digitalocean.svg"
+                alt="DigitalOcean partner"
+                width={200}
+                height={65}
+                className="h-9 w-auto rounded mix-blend-multiply"
+              />
+            </a>
             <span className="flex items-center gap-2.5 text-[15px] font-medium text-ink/80">
               <Image src="/gcp.png" alt="" width={340} height={340} className="h-8 w-8" />
               Google Cloud
             </span>
+            <a
+              href="https://railway.com?referralCode=B7-gXA"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="flex items-center gap-2 text-[15px] font-medium text-ink/80 transition-colors hover:text-plum"
+            >
+              <Image src="/railway.svg" alt="" width={28} height={28} className="h-7 w-7" />
+              Railway
+            </a>
             <p className="text-[15px] text-ink/60 sm:ml-auto">
               Every enquiry gets a reply from an engineer within 24 hours.
             </p>
@@ -137,6 +155,9 @@ export default function Home() {
             </ol>
           </div>
         </section>
+
+        {/* Tools */}
+        <ToolsLedger />
 
         {/* Contact */}
         <section

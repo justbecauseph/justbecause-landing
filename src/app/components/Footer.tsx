@@ -34,6 +34,9 @@ export default function Footer() {
           <a href="#contact" className="transition-colors hover:text-white">
             Contact
           </a>
+          <a href="https://tools.justbecause.ph" className="transition-colors hover:text-white">
+            Tools
+          </a>
           <a
             href="https://github.com/justbecauseph/"
             target="_blank"
